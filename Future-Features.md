@@ -1,6 +1,6 @@
 # Future Features
 
-Planned improvements and features for **CustomFlight**:
+Planned improvements and features for **Custom Flight**:
 
 - **Cooldown Timers**: Set cooldown periods to control how frequently players can toggle flight.
 - **Flight Duration Limits**: Automatically disable flight after a set time for specific players.
