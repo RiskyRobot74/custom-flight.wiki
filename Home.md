@@ -15,7 +15,7 @@ Welcome to the **Custom Flight** plugin wiki! Here, you'll find everything you n
 
 - [Installation](https://github.com/RiskyRobot74/custom-flight/wiki/Installation)
 - [Commands and Permissions](https://github.com/RiskyRobot74/custom-flight/wiki/Commands-and-Permissions)
-- [Configuration](#configuration)
+- [Configuration](https://github.com/RiskyRobot74/custom-flight/wiki/Configuration)
 - [Troubleshooting](#troubleshooting)
 - [Future Features](#future-features)
 
