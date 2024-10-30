@@ -24,4 +24,4 @@ The `/fly` command allows players to toggle their flight mode or control flight 
 - **Default**: Enabled for all players.
 - **Example**: Use a permissions plugin like LuckPerms to grant or restrict this permission as needed.
 
-Head over to the [Configuration](#configuration) page to learn how to set up and customize `plugin.yml`.
+Head over to the [Configuration](https://github.com/RiskyRobot74/custom-flight/wiki/Configuration) page to learn how to set up and customize `plugin.yml`.
