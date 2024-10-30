@@ -7,4 +7,4 @@ Follow these steps to install the **Custom Flight** plugin on your Paper Minecra
 3. **Restart the Server**: Fully restart or reload the server to activate the plugin.
 4. **Check the Log**: Ensure the plugin loaded correctly by looking for `[CustomFlight] Custom Flight has loaded` in the server console.
 
-Now you're ready to start using Custom Flight! Check the [Commands and Permissions](#commands-and-permissions) page for details on available commands.
+Now you're ready to start using Custom Flight! Check the [Commands and Permissions](https://github.com/RiskyRobot74/custom-flight/wiki/Commands-and-Permissions) page for details on available commands.
