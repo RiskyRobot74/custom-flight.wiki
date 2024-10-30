@@ -1,8 +1,8 @@
-# CustomFlight Plugin Wiki
+# Custom Flight Plugin Wiki
 
-Welcome to the **CustomFlight** plugin wiki! Here, you'll find everything you need to set up and use the plugin, along with advanced configurations and troubleshooting tips.
+Welcome to the **Custom Flight** plugin wiki! Here, you'll find everything you need to set up and use the plugin, along with advanced configurations and troubleshooting tips.
 
-**CustomFlight** allows players on your Minecraft server to fly even in survival mode, with adjustable speed and permissions for controlled access. This is ideal for builders, moderators, or players who need a temporary flight mode.
+**Custom Flight** allows players on your Minecraft server to fly even in survival mode, with adjustable speed and permissions for controlled access. This is ideal for builders, moderators, or players who need a temporary flight mode.
 
 ## Key Features
 
